@@ -1,0 +1,13 @@
+#: locale=en
+
+## Tour
+
+### Description
+
+### Title
+tour.name = LAKI PAY
+
+## Media
+
+### Title
+panorama_834E70F4_88D8_0F0C_4196_298703A6F3B7.label = 360
